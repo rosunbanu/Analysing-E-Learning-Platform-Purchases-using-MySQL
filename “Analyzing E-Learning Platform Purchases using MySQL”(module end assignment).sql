@@ -234,14 +234,6 @@ select *,
 ifnull(quantity,0) as quantity 
 from purchases;
 
-
-
-
-
-
-
-
-
 ##view
 create view category_performance as
 select
